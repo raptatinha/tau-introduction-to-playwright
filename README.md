@@ -24,7 +24,7 @@ There are two ways to follow the course:
 
 ## Requirements
 - [Git](https://git-scm.com/downloads)
-- [Node.js](https://nodejs.org/en/download) v26 (v24 also works; Playwright requires v20 or newer). The `.nvmrc` file pins v26 for `nvm use`.
+- [Node.js](https://nodejs.org/en/download) v26 (v24 also works). The `.nvmrc` file pins v26 for `nvm use`.
 - [VS Code](https://code.visualstudio.com/docs/getstarted/getting-started)
 - Any terminal. On Windows, we suggest Git Bash, which comes with Git.
 
@@ -46,6 +46,8 @@ On your terminal, inside the project folder, type:
 1. `npx playwright install`
 1. `npx playwright test --project=chromium` to check that everything works
 
+If you run step 4 on `main`, two tests fail on purpose. See the next section.
+
 When you move to another chapter, repeat steps 1 to 3 with that chapter's branch. If Git says you have changes, commit them first.
 
 ## What should I expect when running the tests?
@@ -56,7 +58,8 @@ When you move to another chapter, repeat steps 1 to 3 with that chapter's branch
 1. Create a free account at [Applitools](https://auth.applitools.com/users/register) and copy your API key from the user menu. There is nothing to install on your computer.
 1. Copy `.env.example` to a new file called `.env`, in the same folder: `cp .env.example .env`
 1. In `.env`, type your key right after `APPLITOOLS_API_KEY=`
-1. Run `npm run test:visual:acme`
+1. Run `npm run test:visual:acme` for the ACME example
+1. Run `npm run test:visual:playwright` for the Playwright website example. It runs on Chromium, Firefox and WebKit
 
 Git ignores the `.env` file. Never share your key or add it to `.env.example`.
 

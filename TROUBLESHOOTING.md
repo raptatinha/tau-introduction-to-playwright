@@ -19,7 +19,7 @@ Repeat the last line for the other chapters.
 You are on `main`, which has the finished code, or on the branch of that chapter, which has the code as it is at the end. To write it yourself, see "Which branch should I use?" in the [README](README.md).
 
 ### I don't have `demo-todo-app.spec.ts`, or the scripts in `package.json`
-`npm init playwright@latest` doesn't create them. Copy them from the [chapter-2 branch](https://github.com/raptatinha/tau-introduction-to-playwright/tree/chapter-2).
+`npm init playwright@latest` doesn't create them. Copy the spec file from the [chapter-1 branch](https://github.com/raptatinha/tau-introduction-to-playwright/blob/chapter-1/tests-examples/demo-todo-app.spec.ts) and the scripts from the [chapter-2 `package.json`](https://github.com/raptatinha/tau-introduction-to-playwright/blob/chapter-2/package.json). The spec file on later branches has a test that fails on purpose, for Chapter 2.
 
 ### My `playwright.config.ts` is different from the video
 A new project gets a newer version of this file. The differences you need are in the [Chapter 2 notes](course-updates/chapter2.MD), and you can compare yours with the [chapter-2 file](https://github.com/raptatinha/tau-introduction-to-playwright/blob/chapter-2/playwright.config.ts).
