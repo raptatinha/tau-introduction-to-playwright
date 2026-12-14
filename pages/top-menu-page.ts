@@ -26,6 +26,15 @@ export class TopMenuPage {
         await expect(this.page.locator('#nprogress')).toHaveCount(0); // loading bar at the top of the page
     }
 
+    // Not in the video: the images on the page load only when they scroll into view.
+    // Load them before a full-page screenshot, or the screenshot can have blank spaces.
+    async loadImages() {
+        for (const image of await this.page.getByRole('article').getByRole('img').all()) {
+            await image.scrollIntoViewIfNeeded();
+            await expect(image).not.toHaveJSProperty('naturalWidth', 0); // 0 until the image loads
+        }
+    }
+
     async hoverNode() {
         // wait for the new page: the URL changes before the content
         await expect(this.installationHeading).toBeVisible();
