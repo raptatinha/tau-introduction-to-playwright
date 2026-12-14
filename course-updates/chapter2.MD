@@ -1,6 +1,6 @@
 # Chapter 2 - What changed since the video
 
-The video was recorded in 2023. Last reviewed: November 2026.
+The video was recorded in 2023. Last reviewed: December 2026.
 
 - **2.1 - dotenv:** a new project has `import dotenv from 'dotenv'` lines instead of `require('dotenv').config()`. Both work. The repository adds `{ quiet: true }` to hide a log message.
 - **2.1 - timeouts:** `timeout` and `expect` go outside the `use` block (the video corrects this too).
