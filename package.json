@@ -7,7 +7,10 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
+  "engines": {
+    "node": ">=24"
+  },
   "devDependencies": {
-    "@playwright/test": "1.65.1"
+    "@playwright/test": "1.66.0"
   }
 }
