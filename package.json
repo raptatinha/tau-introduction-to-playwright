@@ -16,9 +16,12 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
+  "engines": {
+    "node": ">=24"
+  },
   "devDependencies": {
-    "@applitools/eyes-playwright": "1.53.1",
-    "@playwright/test": "1.65.1",
+    "@applitools/eyes-playwright": "1.56.3",
+    "@playwright/test": "1.66.0",
     "dotenv": "18.0.10"
   }
 }
