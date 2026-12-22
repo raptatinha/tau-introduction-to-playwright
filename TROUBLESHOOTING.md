@@ -24,6 +24,9 @@ You are on `main`, which has the finished code, or on the branch of that chapter
 ### My `playwright.config.ts` is different from the video
 A new project gets a newer version of this file. The differences you need are in the [Chapter 2 notes](course-updates/chapter2.MD), and you can compare yours with the [chapter-2 file](https://github.com/raptatinha/tau-introduction-to-playwright/blob/chapter-2/playwright.config.ts).
 
+### VS Code underlines `require` or `process` in red
+Your copy doesn't have the `tsconfig.json` and `@types/node` that were added to every branch in 2026. Run `git pull` and then `npm ci`, or copy [`tsconfig.json`](tsconfig.json) into your project and run `npm i -D @types/node`. The tests run either way: only the editor shows these errors.
+
 ### PowerShell says that running scripts is disabled on this system
 Use another terminal. In VS Code, open the menu next to **+** in the Terminal panel and choose Git Bash or Command Prompt.
 
